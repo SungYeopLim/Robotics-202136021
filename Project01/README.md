@@ -13,11 +13,12 @@ Project01/
 ├── obstacle_avoidance/
 │   └── obstacle_avoidance.ino         # [ESP32] LiDAR 장애물 회피 주행 코드
 └── algorithm/
-    └── algorithm.pdf                  # 수정한 알고리즘 (LaTeX 렌더링 결과)
+    ├── algorithm.pdf                  # 수정한 알고리즘 (LaTeX 렌더링 결과)
+    └── algorithm.png                  # README 표시용 이미지 (PDF를 PNG로 변환)
 ```
 
 - `.ino` 파일은 Arduino IDE 규칙에 따라 파일 이름과 같은 이름의 폴더 안에 두었다.
-- 알고리즘은 LaTeX(`algorithm`, `algpseudocode`)로 작성해 PDF로 저장했다.
+- 알고리즘은 LaTeX(`algorithm`, `algpseudocode`)로 작성해 PDF로 저장했다. GitHub README에서는 PDF가 이미지로 표시되지 않아, 같은 내용을 PNG로 변환해 함께 두었다.
 
 ---
 
@@ -127,7 +128,9 @@ Local minima는 로봇이 코너 같은 곳에 갇혀 빠져나오지 못하는 
 
 ### 5.2 수정한 알고리즘
 
-![수정한 알고리즘](./algorithm/algorithm.pdf)
+![수정한 알고리즘](./algorithm/algorithm.png)
+
+PDF 원본: [algorithm.pdf](./algorithm/algorithm.pdf)
 
 ### 5.3 알고리즘과 코드의 대응
 
