@@ -22,33 +22,34 @@ class LidarMapper(Node):
 
     def scan_callback(self, msg: LaserScan):
 
-        i = 0
-          
-        distance = msg.ranges[i]
+        for i, distance in enumerate(msg.ranges):
+            # inf, nan은 측정 범위 안에 물체가 없다는 뜻이므로 건너뜀
+            if not math.isfinite(distance):
+                continue
 
-        i += 1
+            # i번째 점의 각도 = 시작 각도 + i * 각도 간격
+            theta = msg.angle_min + i * msg.angle_increment
+            x = math.cos(theta) * distance
+            y = math.sin(theta) * distance
 
-        theta = msg.angle_increment
-        x = math.cos(theta) * distance
-        y = math.sin(theta) * distance
+            point = PointStamped()
+            point.header.frame_id = 'hello_laser'
+            point.header.stamp = rclpy.time.Time().to_msg()
+            point.point.x = x
+            point.point.y = y
+            point.point.z = 0.0
 
-        point = PointStamped()
-        point.header.frame_id = 'hello_laser'
-        # point.header.frame_id = 'hello_base_link'
-        point.header.stamp = rclpy.time.Time()
-        point.point.x = x
-        point.point.y = y
-        point.point.z = 0.0
+            try:
+                # 라이다 기준 좌표 -> 세상 기준(hello_odom) 절대 좌표
+                transformed = self.tf_buffer.transform(point, 'hello_odom')
 
-        try:
-            transformed = self.tf_buffer.transform(point, 'hello_laser')
-            # transformed = self.tf_buffer.transform(point, 'hello_base_link')
-            # transformed = self.tf_buffer.transform(point, 'hello_odom')
+            except Exception as e:
+                self.get_logger().warn(f"TF not ready: {e}")
+                return
 
-            self.get_logger().info(f"TF point: x={transformed.point.x:.2f}, y={transformed.point.y:.2f}, z={transformed.point.z:.2f}")
+            self.points.append(transformed.point)
 
-        except Exception as e:
-            self.get_logger().warn(f"TF not ready: {e}")
+        self.get_logger().info(f"saved points: {len(self.points)}")
 
         self.publish_markers()
 
@@ -58,7 +59,7 @@ class LidarMapper(Node):
         for i, p in enumerate(self.points[-2000:]):
 
             marker = Marker()
-            marker.header.frame_id = "odom"
+            marker.header.frame_id = "hello_odom"
             marker.header.stamp = self.get_clock().now().to_msg()
             marker.ns = "lidar_points"
             marker.id = i
