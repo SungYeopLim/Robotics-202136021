@@ -1,0 +1,30 @@
+[0.519s] Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/3_lidar': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/3_lidar build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/install.log --install-scripts $base/lib/3_lidar --single-version-externally-managed install_data
+[0.706s] running egg_info
+[0.718s] writing ../build/3_lidar/3_lidar.egg-info/PKG-INFO
+[0.718s] writing dependency_links to ../build/3_lidar/3_lidar.egg-info/dependency_links.txt
+[0.718s] writing entry points to ../build/3_lidar/3_lidar.egg-info/entry_points.txt
+[0.718s] writing requirements to ../build/3_lidar/3_lidar.egg-info/requires.txt
+[0.718s] writing top-level names to ../build/3_lidar/3_lidar.egg-info/top_level.txt
+[0.741s] reading manifest file '../build/3_lidar/3_lidar.egg-info/SOURCES.txt'
+[0.741s] writing manifest file '../build/3_lidar/3_lidar.egg-info/SOURCES.txt'
+[0.741s] running build
+[0.741s] running build_py
+[0.742s] copying 3_lidar/simple_oa.py -> /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar
+[0.742s] running install
+[0.746s] running install_lib
+[0.758s] copying /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar/simple_oa.py -> /home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar
+[0.758s] byte-compiling /home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/simple_oa.py to simple_oa.cpython-312.pyc
+[0.758s]   File "/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/simple_oa.py", line 35
+[0.758s]     ts.twist.angluar.z = self.angular_speed if left_avg < right_avg else ts.twist.angluar.z = 0
+[0.759s]     ^^^^^^^^^^^^^^^^^^
+[0.759s] SyntaxError: cannot assign to attribute here. Maybe you meant '==' instead of '='?
+[0.759s] 
+[0.759s] running install_data
+[0.759s] running install_egg_info
+[0.771s] removing '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar-0.0.0-py3.12.egg-info' (and everything under it)
+[0.771s] Copying ../build/3_lidar/3_lidar.egg-info to /home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar-0.0.0-py3.12.egg-info
+[0.772s] running install_scripts
+[0.852s] Installing simple_oa script to /home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/3_lidar
+[0.853s] Installing simple_yaw_oa script to /home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/3_lidar
+[0.853s] writing list of installed files to '/home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/install.log'
+[0.869s] Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/3_lidar' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/3_lidar build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/install.log --install-scripts $base/lib/3_lidar --single-version-externally-managed install_data

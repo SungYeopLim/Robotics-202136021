@@ -1,0 +1,16 @@
+[0.015s] Invoking command in '/home/edu25/robot_navigation/colcon_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/custom_interfaces:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/edu25/robot_navigation/colcon_ws/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/home/edu25/robot_navigation/colcon_ws/install/custom_interfaces
+[0.027s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.198s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.199s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.224s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.244s] -- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.246s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:95 (message):
+[0.246s]   rosidl_generate_interfaces() the passed file 'srv/AddTwoints.srv' doesn't
+[0.246s]   exist relative to the CMAKE_CURRENT_SOURCE_DIR
+[0.247s]   '/home/edu25/robot_navigation/colcon_ws/src/custom_interfaces'
+[0.247s] Call Stack (most recent call first):
+[0.247s]   CMakeLists.txt:7 (rosidl_generate_interfaces)
+[0.247s] 
+[0.247s] [0m
+[0.247s] -- Configuring incomplete, errors occurred!
+[0.250s] Invoked command in '/home/edu25/robot_navigation/colcon_ws/build/custom_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/custom_interfaces:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/edu25/robot_navigation/colcon_ws/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/home/edu25/robot_navigation/colcon_ws/install/custom_interfaces

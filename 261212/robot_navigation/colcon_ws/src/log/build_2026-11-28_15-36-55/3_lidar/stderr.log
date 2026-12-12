@@ -1,0 +1,5 @@
+  File "/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/simple_oa.py", line 35
+    ts.twist.angluar.z = self.angular_speed if left_avg < right_avg else ts.twist.linear.x = 0
+    ^^^^^^^^^^^^^^^^^^
+SyntaxError: cannot assign to attribute here. Maybe you meant '==' instead of '='?
+

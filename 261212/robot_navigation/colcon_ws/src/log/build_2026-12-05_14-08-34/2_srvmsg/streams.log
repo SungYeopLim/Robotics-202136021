@@ -1,0 +1,24 @@
+[0.527s] Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/2_srvmsg': AMENT_PREFIX_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/python3.12/site-packages:/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/2_srvmsg build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/install.log --install-scripts $base/lib/2_srvmsg --single-version-externally-managed install_data
+[0.699s] running egg_info
+[0.712s] writing ../build/2_srvmsg/2_srvmsg.egg-info/PKG-INFO
+[0.712s] writing dependency_links to ../build/2_srvmsg/2_srvmsg.egg-info/dependency_links.txt
+[0.712s] writing entry points to ../build/2_srvmsg/2_srvmsg.egg-info/entry_points.txt
+[0.712s] writing requirements to ../build/2_srvmsg/2_srvmsg.egg-info/requires.txt
+[0.712s] writing top-level names to ../build/2_srvmsg/2_srvmsg.egg-info/top_level.txt
+[0.737s] reading manifest file '../build/2_srvmsg/2_srvmsg.egg-info/SOURCES.txt'
+[0.737s] writing manifest file '../build/2_srvmsg/2_srvmsg.egg-info/SOURCES.txt'
+[0.738s] running build
+[0.738s] running build_py
+[0.738s] running install
+[0.742s] running install_lib
+[0.754s] running install_data
+[0.754s] running install_egg_info
+[0.766s] removing '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg-0.0.0-py3.12.egg-info' (and everything under it)
+[0.767s] Copying ../build/2_srvmsg/2_srvmsg.egg-info to /home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg-0.0.0-py3.12.egg-info
+[0.767s] running install_scripts
+[0.848s] Installing add_ints_client script to /home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/2_srvmsg
+[0.848s] Installing add_ints_server script to /home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/2_srvmsg
+[0.848s] Installing move_robot_client script to /home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/2_srvmsg
+[0.848s] Installing move_robot_server script to /home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/2_srvmsg
+[0.848s] writing list of installed files to '/home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/install.log'
+[0.865s] Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/2_srvmsg' returned '0': AMENT_PREFIX_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/python3.12/site-packages:/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/2_srvmsg build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/install.log --install-scripts $base/lib/2_srvmsg --single-version-externally-managed install_data

@@ -1,0 +1,360 @@
+[0.013s] Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/edu25/robot_navigation/colcon_ws/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces
+[0.165s] -- The C compiler identification is GNU 13.3.0
+[0.174s] -- The CXX compiler identification is GNU 13.3.0
+[0.191s] -- Detecting C compiler ABI info
+[0.281s] -- Detecting C compiler ABI info - done
+[0.290s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.291s] -- Detecting C compile features
+[0.291s] -- Detecting C compile features - done
+[0.301s] -- Detecting CXX compiler ABI info
+[0.384s] -- Detecting CXX compiler ABI info - done
+[0.394s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.394s] -- Detecting CXX compile features
+[0.394s] -- Detecting CXX compile features - done
+[0.401s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.529s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.629s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.636s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.686s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.734s] -- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.252s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.653s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.137s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.145s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.284s] -- Found PythonExtra: /usr/bin/python3  
+[2.663s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.722s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.730s] -- Configuring done (2.7s)
+[2.756s] -- Generating done (0.0s)
+[2.765s] -- Build files have been written to: /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces
+[2.773s] Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/edu25/robot_navigation/colcon_ws/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces
+[2.774s] Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces -- -j16 -l16
+[2.819s] [  1%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[2.822s] [  3%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[2.828s] [  3%] Built target ament_cmake_python_copy_custom_interfaces
+[2.976s] running egg_info
+[2.976s] creating custom_interfaces.egg-info
+[2.980s] [  3%] Built target custom_interfaces__rosidl_generator_type_description
+[2.988s] writing custom_interfaces.egg-info/PKG-INFO
+[2.988s] writing dependency_links to custom_interfaces.egg-info/dependency_links.txt
+[2.988s] writing top-level names to custom_interfaces.egg-info/top_level.txt
+[2.988s] writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[2.989s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.995s] [  4%] Built target custom_interfaces__rs
+[2.999s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.023s] reading manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[3.023s] writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[3.043s] [  6%] Built target ament_cmake_python_build_custom_interfaces_egg
+[3.267s] [  6%] Built target custom_interfaces__cpp
+[3.315s] [  7%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/add_two_ints__type_support.c.o[0m
+[3.316s] [ 10%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/add_two_ints__functions.c.o[0m
+[3.316s] [ 10%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/robot_pose__functions.c.o[0m
+[3.317s] [ 12%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/num__type_support.c.o[0m
+[3.317s] [ 13%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/add_two_ints__description.c.o[0m
+[3.319s] [ 15%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/robot_pose__description.c.o[0m
+[3.321s] [ 16%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/move_robot__functions.c.o[0m
+[3.321s] [ 18%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/move_robot__description.c.o[0m
+[3.322s] [ 21%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/num__functions.c.o[0m
+[3.322s] [ 21%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/num__description.c.o[0m
+[3.322s] [ 23%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/move_robot__type_support.c.o[0m
+[3.326s] [ 24%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/robot_pose__type_support.c.o[0m
+[3.396s] [ 26%] [32m[1mLinking C shared library libcustom_interfaces__rosidl_generator_c.so[0m
+[3.429s] [ 26%] Built target custom_interfaces__rosidl_generator_c
+[3.452s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.453s] [ 29%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.453s] [ 30%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.454s] [ 32%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.456s] [ 33%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.458s] [ 35%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.703s] [ 36%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/msg/robot_pose__type_support.cpp.o[0m
+[3.703s] [ 38%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/srv/move_robot__type_support.cpp.o[0m
+[3.704s] [ 40%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/srv/add_two_ints__type_support.cpp.o[0m
+[3.705s] [ 41%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/srv/move_robot__type_support.cpp.o[0m
+[3.705s] [ 43%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/msg/robot_pose__type_support.cpp.o[0m
+[3.706s] [ 44%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/msg/num__type_support.cpp.o[0m
+[3.707s] [ 46%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/msg/num__type_support.cpp.o[0m
+[3.707s] [ 47%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/srv/add_two_ints__type_support.cpp.o[0m
+[3.741s] [ 49%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/msg/detail/num__type_support.cpp.o[0m
+[3.742s] [ 50%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/srv/detail/add_two_ints__type_support.cpp.o[0m
+[3.742s] [ 52%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/msg/detail/robot_pose__type_support.cpp.o[0m
+[3.743s] [ 53%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_c.so[0m
+[3.744s] [ 55%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/srv/detail/move_robot__type_support.cpp.o[0m
+[3.751s] [ 56%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/srv/detail/add_two_ints__type_support.c.o[0m
+[3.752s] [ 58%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/msg/detail/robot_pose__type_support.c.o[0m
+[3.752s] [ 60%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/srv/detail/move_robot__type_support.c.o[0m
+[3.756s] [ 61%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/msg/detail/num__type_support.c.o[0m
+[3.780s] [ 61%] Built target custom_interfaces__rosidl_typesupport_c
+[3.797s] [ 63%] [32m[1mLinking C shared library libcustom_interfaces__rosidl_typesupport_introspection_c.so[0m
+[3.818s] [ 63%] Built target custom_interfaces__rosidl_typesupport_introspection_c
+[3.868s] [ 64%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/msg/detail/dds_fastrtps/num__type_support.cpp.o[0m
+[3.868s] [ 66%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/srv/detail/dds_fastrtps/add_two_ints__type_support.cpp.o[0m
+[3.868s] [ 67%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/msg/detail/dds_fastrtps/robot_pose__type_support.cpp.o[0m
+[3.868s] [ 69%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/srv/detail/dds_fastrtps/move_robot__type_support.cpp.o[0m
+[3.882s] [ 72%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/msg/detail/num__type_support_c.cpp.o[0m
+[3.882s] [ 72%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/srv/detail/move_robot__type_support_c.cpp.o[0m
+[3.882s] [ 75%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/msg/detail/robot_pose__type_support_c.cpp.o[0m
+[3.882s] [ 75%] [32mBuilding CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/srv/detail/add_two_ints__type_support_c.cpp.o[0m
+[4.163s] [ 76%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[4.205s] [ 78%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_cpp.so[0m
+[4.252s] [ 78%] Built target custom_interfaces__rosidl_typesupport_introspection_cpp
+[4.284s] [ 78%] Built target custom_interfaces__rosidl_typesupport_cpp
+[4.315s] [ 80%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[4.353s] [ 80%] Built target custom_interfaces__rosidl_typesupport_fastrtps_c
+[4.373s] [ 81%] [32m[1mLinking CXX shared library libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.452s] [ 81%] Built target custom_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.475s] [ 81%] Built target custom_interfaces
+[4.526s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.923s] [ 83%] Built target custom_interfaces__py
+[4.940s] [ 84%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/msg/_robot_pose_s.c.o[0m
+[4.941s] [ 86%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/srv/_move_robot_s.c.o[0m
+[4.942s] [ 87%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/srv/_add_two_ints_s.c.o[0m
+[4.944s] [ 89%] [32mBuilding C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/msg/_num_s.c.o[0m
+[5.055s] [ 90%] [32m[1mLinking C shared library libcustom_interfaces__rosidl_generator_py.so[0m
+[5.092s] [ 90%] Built target custom_interfaces__rosidl_generator_py
+[5.113s] [ 92%] [32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[5.114s] [ 93%] [32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.117s] [ 95%] [32mBuilding C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.194s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[5.195s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so[0m
+[5.196s] [100%] [32m[1mLinking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[5.219s] [100%] Built target custom_interfaces_s__rosidl_typesupport_fastrtps_c
+[5.219s] [100%] Built target custom_interfaces_s__rosidl_typesupport_introspection_c
+[5.219s] [100%] Built target custom_interfaces_s__rosidl_typesupport_c
+[5.227s] Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces -- -j16 -l16
+[5.236s] Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces
+[5.242s] -- Install configuration: ""
+[5.243s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/ament_index/resource_index/rosidl_interfaces/custom_interfaces
+[5.243s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/msg/Num.json
+[5.243s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/srv/AddTwoInts.json
+[5.243s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/msg/RobotPose.json
+[5.243s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/srv/MoveRobot.json
+[5.243s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[5.243s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[5.244s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail
+[5.244s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__type_support.h
+[5.244s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__functions.h
+[5.244s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__type_support.c
+[5.244s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__description.c
+[5.244s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__struct.h
+[5.244s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__functions.c
+[5.244s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__functions.h
+[5.245s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__struct.h
+[5.245s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__type_support.h
+[5.245s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__description.c
+[5.245s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__type_support.c
+[5.245s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__functions.c
+[5.245s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_generator_c__visibility_control.h
+[5.245s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/robot_pose.h
+[5.245s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/num.h
+[5.246s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[5.246s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[5.246s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__struct.h
+[5.246s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__description.c
+[5.246s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__type_support.c
+[5.246s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__description.c
+[5.246s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__functions.c
+[5.246s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__functions.h
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__type_support.h
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__type_support.h
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__functions.h
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__struct.h
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__type_support.c
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__functions.c
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/add_two_ints.h
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/move_robot.h
+[5.247s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/environment/library_path.sh
+[5.248s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/environment/library_path.dsv
+[5.248s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_c.so
+[5.248s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_c.so" to ""
+[5.248s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[5.248s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[5.248s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail
+[5.248s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__rosidl_typesupport_fastrtps_c.h
+[5.248s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__rosidl_typesupport_fastrtps_c.h
+[5.249s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.249s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[5.249s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[5.249s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_c.h
+[5.249s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__rosidl_typesupport_fastrtps_c.h
+[5.249s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_c.so
+[5.249s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[5.250s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[5.250s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[5.250s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail
+[5.250s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__rosidl_typesupport_introspection_c.h
+[5.250s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__type_support.c
+[5.250s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__type_support.c
+[5.250s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__rosidl_typesupport_introspection_c.h
+[5.250s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.250s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[5.250s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[5.250s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__type_support.c
+[5.251s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__rosidl_typesupport_introspection_c.h
+[5.251s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__rosidl_typesupport_introspection_c.h
+[5.251s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__type_support.c
+[5.251s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_c.so
+[5.251s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[5.251s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_c.so
+[5.251s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_c.so" to ""
+[5.251s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[5.251s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[5.251s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail
+[5.251s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__traits.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__type_support.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__traits.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__type_support.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__builder.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__builder.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__struct.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__struct.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/robot_pose.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/num.hpp
+[5.252s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.252s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[5.253s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__builder.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__struct.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__traits.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__type_support.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__struct.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__type_support.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__builder.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__traits.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/add_two_ints.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/move_robot.hpp
+[5.253s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[5.253s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[5.253s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/dds_fastrtps
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[5.253s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.253s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[5.254s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__rosidl_typesupport_fastrtps_cpp.hpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/dds_fastrtps
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[5.254s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.254s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces
+[5.254s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg
+[5.254s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__rosidl_typesupport_introspection_cpp.hpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__type_support.cpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__type_support.cpp
+[5.254s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv
+[5.254s] -- Up-to-date: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__rosidl_typesupport_introspection_cpp.hpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__rosidl_typesupport_introspection_cpp.hpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__type_support.cpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__type_support.cpp
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_cpp.so
+[5.254s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_cpp.so
+[5.254s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_cpp.so" to ""
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/environment/pythonpath.sh
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/environment/pythonpath.dsv
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[5.254s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_robot_pose_s.c
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_robot_pose.py
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_num_s.c
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/__init__.py
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_num.py
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_c.c
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/__init__.py
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_add_two_ints_s.c
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_add_two_ints.py
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_move_robot_s.c
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/__init__.py
+[5.255s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_move_robot.py
+[5.291s] Listing '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces'...
+[5.291s] Compiling '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/__init__.py'...
+[5.291s] Listing '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg'...
+[5.291s] Compiling '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/__init__.py'...
+[5.291s] Compiling '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_num.py'...
+[5.291s] Compiling '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_robot_pose.py'...
+[5.291s] Listing '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv'...
+[5.291s] Compiling '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/__init__.py'...
+[5.291s] Compiling '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_add_two_ints.py'...
+[5.291s] Compiling '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_move_robot.py'...
+[5.295s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[5.295s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[5.295s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so
+[5.295s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[5.295s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so
+[5.295s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so" to ""
+[5.295s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_py.so
+[5.295s] -- Set non-toolchain portion of runtime path of "/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_py.so" to ""
+[5.295s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/src
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/src/msg
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/src/msg/rmw.rs
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/src/msg.rs
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/src/lib.rs
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/src/srv.rs
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/src/srv
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/src/srv/rmw.rs
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/Cargo.toml
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/rust/build.rs
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/msg/Num.idl
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/srv/AddTwoInts.idl
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/msg/RobotPose.idl
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/srv/MoveRobot.idl
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/msg/Num.msg
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/srv/AddTwoInts.srv
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/msg/RobotPose.msg
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/srv/MoveRobot.srv
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/ament_index/resource_index/package_run_dependencies/custom_interfaces
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/ament_index/resource_index/parent_prefix_path/custom_interfaces
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.sh
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.dsv
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/environment/path.sh
+[5.296s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/environment/path.dsv
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/local_setup.bash
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/local_setup.sh
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/local_setup.zsh
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/local_setup.dsv
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.dsv
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/ament_index/resource_index/packages/custom_interfaces
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cExport.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cExport-noconfig.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cExport.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cppExport.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.297s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cppExport.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_pyExport.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake-extras.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig-version.cmake
+[5.298s] -- Installing: /home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.xml
+[5.300s] Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces

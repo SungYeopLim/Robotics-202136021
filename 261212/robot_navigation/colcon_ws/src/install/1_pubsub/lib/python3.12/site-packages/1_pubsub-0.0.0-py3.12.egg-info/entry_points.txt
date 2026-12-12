@@ -1,0 +1,6 @@
+[console_scripts]
+listener = 1_pubsub.listener:main
+processor = 1_pubsub.processor:main
+publisher = 1_pubsub.publisher:main
+subscriber = 1_pubsub.subscriber:main
+talker = 1_pubsub.talker:main

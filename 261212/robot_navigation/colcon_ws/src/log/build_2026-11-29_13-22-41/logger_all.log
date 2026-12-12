@@ -1,0 +1,347 @@
+[0.099s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.099s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x72bea0595ca0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72bea0595970>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72bea0595970>>, mixin_verb=('build',))
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.140s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/edu25/robot_navigation/colcon_ws/src'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(1_pubsub) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package '1_pubsub' with type 'ros.ament_python' and name '1_pubsub'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(2_srvmsg) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package '2_srvmsg' with type 'ros.ament_python' and name '2_srvmsg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(3_lidar) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package '3_lidar' with type 'ros.ament_python' and name '3_lidar'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(custom_interfaces) by extension 'ros'
+[0.164s] DEBUG:colcon.colcon_core.package_identification:Package 'custom_interfaces' with type 'ros.ament_cmake' and name 'custom_interfaces'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(t_transform) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 't_transform' with type 'ros.ament_python' and name 't_transform'
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.165s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.185s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/edu25/robot_navigation/colcon_ws/install
+[0.186s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 395 installed packages in /opt/ros/jazzy
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'cmake_target' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '1_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.219s] DEBUG:colcon.colcon_core.verb:Building package '1_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/edu25/robot_navigation/colcon_ws/src/build/1_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub', 'merge_install': False, 'path': '/home/edu25/robot_navigation/colcon_ws/src/1_pubsub', 'symlink_install': False, 'test_result_base': None}
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'cmake_target' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'cmake_clean_cache' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'cmake_clean_first' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'cmake_force_configure' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'ament_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'catkin_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package '3_lidar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.219s] DEBUG:colcon.colcon_core.verb:Building package '3_lidar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/edu25/robot_navigation/colcon_ws/src/build/3_lidar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar', 'merge_install': False, 'path': '/home/edu25/robot_navigation/colcon_ws/src/3_lidar', 'symlink_install': False, 'test_result_base': None}
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'custom_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.220s] DEBUG:colcon.colcon_core.verb:Building package 'custom_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces', 'merge_install': False, 'path': '/home/edu25/robot_navigation/colcon_ws/src/custom_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'cmake_target' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'cmake_clean_cache' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'cmake_clean_first' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'cmake_force_configure' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'ament_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'catkin_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 't_transform' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.220s] DEBUG:colcon.colcon_core.verb:Building package 't_transform' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/edu25/robot_navigation/colcon_ws/src/build/t_transform', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform', 'merge_install': False, 'path': '/home/edu25/robot_navigation/colcon_ws/src/t_transform', 'symlink_install': False, 'test_result_base': None}
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'cmake_target' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'cmake_clean_first' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'cmake_force_configure' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'ament_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package '2_srvmsg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.220s] DEBUG:colcon.colcon_core.verb:Building package '2_srvmsg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg', 'merge_install': False, 'path': '/home/edu25/robot_navigation/colcon_ws/src/2_srvmsg', 'symlink_install': False, 'test_result_base': None}
+[0.220s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.221s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.221s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/edu25/robot_navigation/colcon_ws/src/custom_interfaces' with build type 'ament_cmake'
+[0.221s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/edu25/robot_navigation/colcon_ws/src/custom_interfaces'
+[0.223s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.224s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.224s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.226s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/edu25/robot_navigation/colcon_ws/src/1_pubsub' with build type 'ament_python'
+[0.226s] Level 1:colcon.colcon_core.shell:create_environment_hook('1_pubsub', 'ament_prefix_path')
+[0.226s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/hook/ament_prefix_path.ps1'
+[0.227s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/hook/ament_prefix_path.dsv'
+[0.227s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/hook/ament_prefix_path.sh'
+[0.228s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.228s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.230s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/edu25/robot_navigation/colcon_ws/src/3_lidar' with build type 'ament_python'
+[0.230s] Level 1:colcon.colcon_core.shell:create_environment_hook('3_lidar', 'ament_prefix_path')
+[0.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/hook/ament_prefix_path.ps1'
+[0.230s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/hook/ament_prefix_path.dsv'
+[0.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/hook/ament_prefix_path.sh'
+[0.231s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.231s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.233s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/edu25/robot_navigation/colcon_ws/src/t_transform' with build type 'ament_python'
+[0.233s] Level 1:colcon.colcon_core.shell:create_environment_hook('t_transform', 'ament_prefix_path')
+[0.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/hook/ament_prefix_path.ps1'
+[0.233s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/hook/ament_prefix_path.dsv'
+[0.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/hook/ament_prefix_path.sh'
+[0.234s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.234s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.239s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/3_lidar:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces -- -j16 -l16
+[0.390s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/edu25/robot_navigation/colcon_ws/src/1_pubsub'
+[0.390s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.390s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.533s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/edu25/robot_navigation/colcon_ws/src/3_lidar'
+[0.533s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.533s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.677s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/edu25/robot_navigation/colcon_ws/src/t_transform'
+[0.678s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.678s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.687s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/3_lidar:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces -- -j16 -l16
+[0.695s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/3_lidar:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces
+[0.751s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_interfaces)
+[0.751s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu25/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu25/robot_navigation/colcon_ws/install/3_lidar:/home/edu25/robot_navigation/colcon_ws/install/1_pubsub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/edu25/robot_navigation/colcon_ws/src/build/custom_interfaces
+[0.756s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces' for CMake module files
+[0.757s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces' for CMake config files
+[0.758s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'cmake_prefix_path')
+[0.758s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.ps1'
+[0.759s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.dsv'
+[0.759s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.sh'
+[0.760s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib'
+[0.760s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'ld_library_path_lib')
+[0.761s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.ps1'
+[0.761s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.dsv'
+[0.762s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.sh'
+[0.762s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/bin'
+[0.762s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/pkgconfig/custom_interfaces.pc'
+[0.762s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages'
+[0.763s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'pythonpath')
+[0.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.ps1'
+[0.763s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.dsv'
+[0.764s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.sh'
+[0.764s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/bin'
+[0.765s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.ps1'
+[0.766s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.dsv'
+[0.767s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.sh'
+[0.768s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.bash'
+[0.768s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.zsh'
+[0.768s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/colcon-core/packages/custom_interfaces)
+[0.769s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_interfaces)
+[0.769s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces' for CMake module files
+[0.769s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces' for CMake config files
+[0.770s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'cmake_prefix_path')
+[0.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.ps1'
+[0.770s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.dsv'
+[0.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/cmake_prefix_path.sh'
+[0.771s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib'
+[0.771s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'ld_library_path_lib')
+[0.771s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.ps1'
+[0.771s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.dsv'
+[0.771s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/ld_library_path_lib.sh'
+[0.771s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/bin'
+[0.771s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/pkgconfig/custom_interfaces.pc'
+[0.772s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages'
+[0.772s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_interfaces', 'pythonpath')
+[0.772s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.ps1'
+[0.772s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.dsv'
+[0.772s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/hook/pythonpath.sh'
+[0.773s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/bin'
+[0.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.ps1'
+[0.773s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.dsv'
+[0.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.sh'
+[0.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.bash'
+[0.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/custom_interfaces/package.zsh'
+[0.774s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/share/colcon-core/packages/custom_interfaces)
+[0.774s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/edu25/robot_navigation/colcon_ws/src/2_srvmsg' with build type 'ament_python'
+[0.775s] Level 1:colcon.colcon_core.shell:create_environment_hook('2_srvmsg', 'ament_prefix_path')
+[0.775s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/hook/ament_prefix_path.ps1'
+[0.775s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/hook/ament_prefix_path.dsv'
+[0.775s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/hook/ament_prefix_path.sh'
+[0.776s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.776s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.933s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/edu25/robot_navigation/colcon_ws/src/2_srvmsg'
+[0.934s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.934s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.139s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: develop, install_egg_info, upload, symlink_data, build_py, extract_messages, compile_catalog, install_lib, update_catalog, test, clean, install_headers, init_catalog, bdist, build_clib, sdist, upload_docs, dist_info, saveopts, install, register, bdist_rpm, bdist_egg, build_scripts, build_ext, easy_install, install_data, bdist_dumb, editable_wheel, alias, check, egg_info, setopt, rotate, build, install_scripts
+[1.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/3_lidar': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/3_lidar build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/install.log --install-scripts $base/lib/3_lidar --single-version-externally-managed install_data
+[1.140s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: develop, install_egg_info, upload, symlink_data, build_py, extract_messages, compile_catalog, install_lib, update_catalog, test, clean, install_headers, init_catalog, bdist, build_clib, sdist, upload_docs, dist_info, saveopts, install, register, bdist_rpm, bdist_egg, build_scripts, build_ext, easy_install, install_data, bdist_dumb, editable_wheel, alias, check, egg_info, setopt, rotate, build, install_scripts
+[1.141s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/t_transform': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/t_transform/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/t_transform build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/t_transform/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/t_transform/install.log --install-scripts $base/lib/t_transform --single-version-externally-managed install_data
+[1.142s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: develop, install_egg_info, upload, symlink_data, build_py, extract_messages, compile_catalog, install_lib, update_catalog, test, clean, install_headers, init_catalog, bdist, build_clib, sdist, upload_docs, dist_info, saveopts, install, register, bdist_rpm, bdist_egg, build_scripts, build_ext, easy_install, install_data, bdist_dumb, editable_wheel, alias, check, egg_info, setopt, rotate, build, install_scripts
+[1.143s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/1_pubsub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/1_pubsub build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/1_pubsub/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data
+[1.304s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: develop, install_egg_info, upload, symlink_data, build_py, extract_messages, compile_catalog, install_lib, update_catalog, test, clean, install_headers, init_catalog, bdist, build_clib, sdist, upload_docs, dist_info, saveopts, install, register, bdist_rpm, bdist_egg, build_scripts, build_ext, easy_install, install_data, bdist_dumb, editable_wheel, alias, check, egg_info, setopt, rotate, build, install_scripts
+[1.305s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/edu25/robot_navigation/colcon_ws/src/2_srvmsg': AMENT_PREFIX_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/python3.12/site-packages:/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/2_srvmsg build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/install.log --install-scripts $base/lib/2_srvmsg --single-version-externally-managed install_data
+[1.477s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar' for CMake module files
+[1.478s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar' for CMake config files
+[1.478s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/3_lidar' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/3_lidar build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/3_lidar/install.log --install-scripts $base/lib/3_lidar --single-version-externally-managed install_data
+[1.478s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib'
+[1.478s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/bin'
+[1.478s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/pkgconfig/3_lidar.pc'
+[1.479s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages'
+[1.479s] Level 1:colcon.colcon_core.shell:create_environment_hook('3_lidar', 'pythonpath')
+[1.479s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/hook/pythonpath.ps1'
+[1.479s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/hook/pythonpath.dsv'
+[1.479s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/hook/pythonpath.sh'
+[1.480s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/bin'
+[1.480s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(3_lidar)
+[1.480s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/package.ps1'
+[1.480s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/package.dsv'
+[1.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/package.sh'
+[1.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/package.bash'
+[1.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar/package.zsh'
+[1.481s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/edu25/robot_navigation/colcon_ws/src/install/3_lidar/share/colcon-core/packages/3_lidar)
+[1.483s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform' for CMake module files
+[1.483s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/t_transform' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/t_transform/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/t_transform build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/t_transform/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/t_transform/install.log --install-scripts $base/lib/t_transform --single-version-externally-managed install_data
+[1.483s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform' for CMake config files
+[1.484s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/lib'
+[1.484s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/bin'
+[1.484s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/lib/pkgconfig/t_transform.pc'
+[1.484s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/lib/python3.12/site-packages'
+[1.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('t_transform', 'pythonpath')
+[1.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/hook/pythonpath.ps1'
+[1.484s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/hook/pythonpath.dsv'
+[1.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/hook/pythonpath.sh'
+[1.485s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/bin'
+[1.485s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(t_transform)
+[1.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/package.ps1'
+[1.485s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/package.dsv'
+[1.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/package.sh'
+[1.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/package.bash'
+[1.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/t_transform/package.zsh'
+[1.486s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/edu25/robot_navigation/colcon_ws/src/install/t_transform/share/colcon-core/packages/t_transform)
+[1.495s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub' for CMake module files
+[1.495s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/1_pubsub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/1_pubsub build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/1_pubsub/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data
+[1.495s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub' for CMake config files
+[1.496s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/lib'
+[1.496s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/bin'
+[1.496s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/lib/pkgconfig/1_pubsub.pc'
+[1.496s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages'
+[1.496s] Level 1:colcon.colcon_core.shell:create_environment_hook('1_pubsub', 'pythonpath')
+[1.496s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/hook/pythonpath.ps1'
+[1.497s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/hook/pythonpath.dsv'
+[1.497s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/hook/pythonpath.sh'
+[1.497s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/bin'
+[1.497s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(1_pubsub)
+[1.497s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/package.ps1'
+[1.498s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/package.dsv'
+[1.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/package.sh'
+[1.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/package.bash'
+[1.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/package.zsh'
+[1.499s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/edu25/robot_navigation/colcon_ws/src/install/1_pubsub/share/colcon-core/packages/1_pubsub)
+[1.654s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg' for CMake module files
+[1.654s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/edu25/robot_navigation/colcon_ws/src/2_srvmsg' returned '0': AMENT_PREFIX_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/python3.12/site-packages:/home/edu25/robot_navigation/colcon_ws/src/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/2_srvmsg build --build-base /home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/build install --record /home/edu25/robot_navigation/colcon_ws/src/build/2_srvmsg/install.log --install-scripts $base/lib/2_srvmsg --single-version-externally-managed install_data
+[1.654s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg' for CMake config files
+[1.655s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib'
+[1.655s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/bin'
+[1.655s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/pkgconfig/2_srvmsg.pc'
+[1.655s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/lib/python3.12/site-packages'
+[1.655s] Level 1:colcon.colcon_core.shell:create_environment_hook('2_srvmsg', 'pythonpath')
+[1.655s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/hook/pythonpath.ps1'
+[1.655s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/hook/pythonpath.dsv'
+[1.656s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/hook/pythonpath.sh'
+[1.656s] Level 1:colcon.colcon_core.environment:checking '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/bin'
+[1.656s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(2_srvmsg)
+[1.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/package.ps1'
+[1.657s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/package.dsv'
+[1.657s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/package.sh'
+[1.657s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/package.bash'
+[1.657s] INFO:colcon.colcon_core.shell:Creating package script '/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/2_srvmsg/package.zsh'
+[1.657s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/edu25/robot_navigation/colcon_ws/src/install/2_srvmsg/share/colcon-core/packages/2_srvmsg)
+[1.657s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.658s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.658s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.658s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.673s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.673s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.673s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.692s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.692s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/edu25/robot_navigation/colcon_ws/src/install/local_setup.ps1'
+[1.695s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/edu25/robot_navigation/colcon_ws/src/install/_local_setup_util_ps1.py'
+[1.699s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/edu25/robot_navigation/colcon_ws/src/install/setup.ps1'
+[1.703s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/edu25/robot_navigation/colcon_ws/src/install/local_setup.sh'
+[1.703s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/edu25/robot_navigation/colcon_ws/src/install/_local_setup_util_sh.py'
+[1.704s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/edu25/robot_navigation/colcon_ws/src/install/setup.sh'
+[1.706s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/edu25/robot_navigation/colcon_ws/src/install/local_setup.bash'
+[1.707s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/edu25/robot_navigation/colcon_ws/src/install/setup.bash'
+[1.708s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/edu25/robot_navigation/colcon_ws/src/install/local_setup.zsh'
+[1.709s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/edu25/robot_navigation/colcon_ws/src/install/setup.zsh'
