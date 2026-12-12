@@ -1,0 +1,6 @@
+build/
+install/
+log/
+managed_components/
+components/
+sdkconfig.old
