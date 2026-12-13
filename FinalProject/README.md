@@ -23,7 +23,7 @@ FinalProject/
 ├── robot_navigation/
 │   ├── colcon_ws/
 │   │   ├── behavior_trees/nav_to.xml
-│   │   ├── map/                    # custom_map, narrow_map, final_map (.pgm, .yaml)
+│   │   ├── map/                    # narrow_map (.pgm, .yaml)
 │   │   ├── rviz/final_config.rviz
 │   │   └── src/final_project/      # 최종 ROS2 패키지
 │   ├── firmware/esp32/             # ESP-IDF + micro-ROS 펌웨어
@@ -81,6 +81,8 @@ sudo apt install -y ros-jazzy-navigation2 ros-jazzy-nav2-bringup ros-jazzy-slam-
 | `nav_to.xml` | `~/robot_navigation/colcon_ws/behavior_trees/nav_to.xml` |
 | `final_map.yaml` | `~/robot_navigation/colcon_ws/map/final_map.yaml` |
 | `final_config.rviz` | `~/robot_navigation/colcon_ws/rviz/final_config.rviz` |
+
+`final_map.yaml`은 레포에 없고, 3.4 맵핑에서 저장한 파일을 읽는다. 다른 지도를 쓰려면 `map:=` 인자로 yaml 경로를 넘긴다.
 
 ```bash
 cd ~
@@ -283,14 +285,16 @@ micro-ROS는 메모리가 작은 MCU에서 ROS2 노드를 실행하게 해 준�
 
 ### 6.3 `custom_world.world` 맵핑
 
-`corner_escape_oa`로 로봇이 스스로 돌아다니는 동안 slam_toolbox로 지도를 만들고 `custom_map`으로 저장한다. `custom_slam.launch.py` 하나가 custom_world, slam_toolbox, RViz, `corner_escape_oa`를 함께 실행한다.
+`corner_escape_oa`로 로봇이 스스로 돌아다니는 동안 slam_toolbox로 지도를 만들고 `custom_world`로 저장한다. `custom_slam.launch.py` 하나가 custom_world, slam_toolbox, RViz, `corner_escape_oa`를 함께 실행한다.
 
 ```bash
 ros2 launch 8_custom_config custom_slam.launch.py
-ros2 run nav2_map_server map_saver_cli -f ~/robot_navigation/colcon_ws/map/custom_map
+ros2 run nav2_map_server map_saver_cli -f ~/robot_navigation/colcon_ws/map/custom_world
 ```
 
-<!-- TODO(강의실): 저장한 custom_map 캡처 이미지와 결과 -->
+![custom_world 맵핑 결과](./docs/images/custom_world.png)
+
+저장한 지도에는 바깥 벽, 가운데 막대, 원형 기둥이 모두 담겼다. 8장 Behavior Tree 실습에서는 이 지도를 `custom_world.yaml`로 불러 쓴다.
 
 시연 영상: [obstacle_avoider_mapping.mp4](./docs/videos/obstacle_avoider_mapping.mp4)
 
@@ -313,9 +317,7 @@ Costmap은 장애물에서 `robot_radius` 안쪽을 253(내접)으로 채우고,
 
 ### 7.2 Costmap 튜닝
 
-<!-- TODO(강의실): 최종 값으로 바꾸고 열 이름 "시작값"을 "변경"으로 -->
-
-| 파라미터 | 기존 (Global / Local) | 시작값 (Global / Local) |
+| 파라미터 | 기존 (Global / Local) | 변경 (Global / Local) |
 | --- | --- | --- |
 | `robot_radius` | 0.5 / 0.22 | 0.13 / 0.13 |
 | `inflation_radius` | 0.7 / 0.70 | 0.35 / 0.25 |
@@ -338,13 +340,13 @@ MPPI는 목표까지 거리에 따라 켜지는 Critic이 바뀐다(`threshold_t
 
 기본 가중치만 보면 Global Path를 따르게 하는 PathAlign(14)이 Costmap 비용을 보는 Cost(3.81)의 약 네 배라서, 장애물에 가까워지더라도 Global Path를 따르는 궤적이 뽑히기 쉽다. 아래는 구간별로 확인할 현상과 관련된 Critic 조합이다.
 
-<!-- TODO(강의실): 실제로 바꾼 Critic 값과 관찰한 현상으로 "조정" 칸 채우기 -->
+| 구간 | 확인할 현상 | 관련 Critic 조합 |
+| --- | --- | --- |
+| 동쪽 지그재그 기둥 | 기둥 가장자리를 스치며 지나감 | PathAlign(14)·PathFollow(5)에 비해 Cost(3.81)가 낮음 |
+| 북쪽 상자 틈 | 틈 앞에서 멈칫하거나 후진 | 틈 안 궤적이 모두 높은 Cost를 받아, 경로를 따르게 하는 Critic과 맞섬 |
+| 중앙 방 출입구 | 크게 돌거나 좌우로 흔들림 | PathAngle(2)이 낮고 PathAlign이 멀리 봄(`offset_from_furthest` 20) |
 
-| 구간 | 확인할 현상 | 관련 Critic 조합 | 조정 |
-| --- | --- | --- | --- |
-| 동쪽 지그재그 기둥 | 기둥 가장자리를 스치며 지나감 | PathAlign(14)·PathFollow(5)에 비해 Cost(3.81)가 낮음 | |
-| 북쪽 상자 틈 | 틈 앞에서 멈칫하거나 후진 | 틈 안 궤적이 모두 높은 Cost를 받아, 경로를 따르게 하는 Critic과 맞섬 | |
-| 중앙 방 출입구 | 크게 돌거나 좌우로 흔들림 | PathAngle(2)이 낮고 PathAlign이 멀리 봄(`offset_from_furthest` 20) | |
+Critic 가중치는 기본값 그대로 두었다. 7.2의 Costmap 튜닝만으로 네 방향 통로에 모두 경로가 나왔다.
 
 ### 7.4 실행
 
@@ -362,7 +364,9 @@ Critic 가중치는 실행 중에 바꿔 볼 수 있다.
 ros2 param set /controller_server FollowPath.CostCritic.cost_weight 5.0
 ```
 
-시연 영상: [costmap_and_mppi.mp4](./docs/videos/costmap_and_mppi.mp4)
+![좁은 통로 통과](./docs/images/costmap_and_mppi.png)
+
+좁은 통로 안에서도 Global Path가 끊기지 않고, MPPI가 통로 중앙을 따라 지나가는 궤적을 찾는다.
 
 ---
 
@@ -409,11 +413,14 @@ ros2 launch 11_bt nav_bringup_bt.launch.py map:=$HOME/robot_navigation/colcon_ws
 ```
 
 - 위치 추정 실패: RViz의 `2D Pose Estimate`로 로봇 위치를 벽 위에 준 뒤 `Nav2 Goal`을 준다.
-- 경로 위 장애물: Gazebo에서 경로 위에 상자를 놓은 뒤 `Nav2 Goal`을 준다.
+- 장애물 위 Goal: RViz의 `Nav2 Goal`을 장애물 위에 준다.
 
-<!-- TODO(강의실): 두 실패 상황 재현 결과 -->
+### 8.4 결과
 
-시연 영상: [project2.mp4](./docs/videos/project2.mp4)
+- 위치 추정 실패: Initial Pose를 벽 위에 주고 Goal을 주자 LocalizationRecovery가 실행되었다. 파티클이 지도 전체로 퍼진 뒤(공분산 타원이 커짐) 로봇이 제자리에서 회전하며 위치를 다시 잡는다.
+- 장애물 위 Goal: Goal을 장애물 위에 주어 도착할 수 없는 상황을 만들었다. Recovery가 실행되어 파티클이 다시 퍼지고 로봇이 제자리에서 회전했지만, Goal이 장애물 안에 있어 도착하지 못했다.
+
+시연 영상: [project2_localization_recovery.mp4](./docs/videos/project2_localization_recovery.mp4), [project2_obstacle_recovery.mp4](./docs/videos/project2_obstacle_recovery.mp4)
 
 ---
 
@@ -484,17 +491,15 @@ ros2 launch 11_bt nav_bringup_bt.launch.py map:=$HOME/robot_navigation/colcon_ws
 
 ## 10. 최종 프로젝트 결과
 
-<!-- TODO(강의실): 실제 맵핑한 final_map 이미지, 자율주행 결과, 튜닝한 값 -->
-
-시연 영상: [final_project.mp4](./docs/videos/final_project.mp4)
+실제 로봇 맵핑은 완료하지 못했다.
 
 ---
 
 ## 11. 기타 참고 사항
 
 - 엔코더는 좌우 뒷바퀴(RL, RR) 두 개만 사용한다. 네 바퀴를 모두 쓰면 interrupt가 두 배로 늘어난다.
-- 바퀴 네 개가 모두 고정된 skid steer 구조라 제자리 회전 시 바퀴가 미끄러진다. 그래서 실제 회전량과 엔코더 계산값이 다를 수 있다. 제자리에서 한 바퀴(360°) 돌린 뒤 `/odom`의 회전각과 비교해 `WHEEL_SEPARATION`을 보정한다(`0.145 × /odom 회전각 / 실제 회전각`). <!-- TODO(강의실): 보정값. 바꾸면 main.cpp와 4.2의 L도 같이 수정 -->
+- 바퀴 네 개가 모두 고정된 skid steer 구조라 제자리 회전 시 바퀴가 미끄러진다. 그래서 실제 회전량과 엔코더 계산값이 다를 수 있다. 제자리에서 한 바퀴(360°) 돌린 뒤 `/odom`의 회전각과 비교해 `WHEEL_SEPARATION`을 보정한다(`0.145 × /odom 회전각 / 실제 회전각`). 현재 펌웨어 값은 보정 전 0.145 m이다.
 - LiDAR 한 바퀴가 끝나면 거리 배열을 0으로 비운다. 비우지 않으면 측정에 실패한 각도에 이전 바퀴의 거리가 남아, 로봇이 돌 때 없는 장애물이 생긴다.
 - 모터는 PWM이 작으면 돌지 않는 구간이 있어, 아주 느린 속도 명령에는 반응하지 않을 수 있다.
 - 모터는 엔코더 속도를 되먹임하는 PID 제어 없이, `/cmd_vel`을 최대 속도(`MAX_LINEAR` 0.30 m/s, `MAX_ANGULAR` 1.00 rad/s)에 대한 비율로 PWM에 바로 바꾼다(개방 루프). 그래서 배터리 전압이나 바닥에 따라 실제 속도가 명령과 다를 수 있다.
-- 엔코더 부호(`LEFT_ENCODER_SIGN`, `RIGHT_ENCODER_SIGN`)는 로봇을 앞으로 보냈을 때 `/odom`의 x가 늘어나는지로 확인한다. <!-- TODO(강의실): 확인 결과 -->
+- 엔코더 부호(`LEFT_ENCODER_SIGN`, `RIGHT_ENCODER_SIGN`)는 로봇을 앞으로 보냈을 때 `/odom`의 x가 늘어나는지로 확인한다. 현재 펌웨어 설정은 `LEFT_ENCODER_SIGN = 1`, `RIGHT_ENCODER_SIGN = -1`이다.
