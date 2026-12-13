@@ -23,7 +23,7 @@ FinalProject/
 ├── robot_navigation/
 │   ├── colcon_ws/
 │   │   ├── behavior_trees/nav_to.xml
-│   │   ├── map/                    # narrow_map (.pgm, .yaml)
+│   │   ├── map/                    # custom_map, narrow_map (.pgm, .yaml)
 │   │   ├── rviz/final_config.rviz
 │   │   └── src/final_project/      # 최종 ROS2 패키지
 │   ├── firmware/esp32/             # ESP-IDF + micro-ROS 펌웨어
@@ -285,16 +285,16 @@ micro-ROS는 메모리가 작은 MCU에서 ROS2 노드를 실행하게 해 준�
 
 ### 6.3 `custom_world.world` 맵핑
 
-`corner_escape_oa`로 로봇이 스스로 돌아다니는 동안 slam_toolbox로 지도를 만들고 `custom_world`로 저장한다. `custom_slam.launch.py` 하나가 custom_world, slam_toolbox, RViz, `corner_escape_oa`를 함께 실행한다.
+`corner_escape_oa`로 로봇이 스스로 돌아다니는 동안 slam_toolbox로 지도를 만들고 `custom_map`으로 저장한다. `custom_slam.launch.py` 하나가 custom_world, slam_toolbox, RViz, `corner_escape_oa`를 함께 실행한다.
 
 ```bash
 ros2 launch 8_custom_config custom_slam.launch.py
-ros2 run nav2_map_server map_saver_cli -f ~/robot_navigation/colcon_ws/map/custom_world
+ros2 run nav2_map_server map_saver_cli -f ~/robot_navigation/colcon_ws/map/custom_map
 ```
 
 ![custom_world 맵핑 결과](./docs/images/custom_world.png)
 
-저장한 지도에는 바깥 벽, 가운데 막대, 원형 기둥이 모두 담겼다. 8장 Behavior Tree 실습에서는 이 지도를 `custom_world.yaml`로 불러 쓴다.
+저장한 지도에는 바깥 벽, 가운데 막대, 원형 기둥이 모두 담겼다. 8장 Behavior Tree 실습에서도 이 지도(`custom_map.yaml`)를 쓴다.
 
 시연 영상: [obstacle_avoider_mapping.mp4](./docs/videos/obstacle_avoider_mapping.mp4)
 
@@ -409,7 +409,7 @@ ReactiveFallback (RecoveryFallback)
 ```bash
 ros2 launch 9_navigation my_nav_world.launch.py
 rviz2 -d ~/robot_navigation/colcon_ws/rviz/final_config.rviz
-ros2 launch 11_bt nav_bringup_bt.launch.py map:=$HOME/robot_navigation/colcon_ws/map/custom_world.yaml use_sim_time:=true autostart:=true
+ros2 launch 11_bt nav_bringup_bt.launch.py map:=$HOME/robot_navigation/colcon_ws/map/custom_map.yaml use_sim_time:=true autostart:=true
 ```
 
 - 위치 추정 실패: RViz의 `2D Pose Estimate`로 로봇 위치를 벽 위에 준 뒤 `Nav2 Goal`을 준다.
